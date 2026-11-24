@@ -1,0 +1,97 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    margin: 0.5%;
+    padding: 0.5%;
+    /*background-color: rgb(109, 200, 228);*/
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    /* Cambiado height por min-height para que la página crezca con el contenido */
+    /* background-color: rgb(78, 168, 209); */
+}
+
+jl div {
+    width: 30%;
+    height: 20%;
+}
+
+jl {
+    position: absolute;
+    border: 3px solid white;
+    top: 22%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+input {
+    text-align: center;
+}
+
+/* Estilos CSS para probar getElementsByClassName() */
+.pares {
+    background-color: aquamarine;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 0.5%;
+}
+
+.impares {
+    background-color: black;
+    color: aquamarine;
+    border: 1px solid aquamarine;
+    border-radius: 8px;
+    padding: 0.5%;
+}
+
+.section1 {
+    float: left;
+    width: 48%;
+    /* Subido ligeramente de 45% a 48% para aprovechar mejor el espacio */
+    min-height: 350px;
+    /* Cambiado height: 40% por min-height para evitar que los textos e inputs se salgan del recuadro */
+    border: 2px solid black;
+    border-radius: 15px;
+    text-align: center;
+    /* background-color: rgba(255, 255, 255, 0.15); */
+}
+
+.section1 img {
+    width: 75%;
+    max-width: 90%;
+    height: auto;
+    /* Asegura que la imagen mantenga su proporción sin deformarse */
+}
+
+/* Añadido solo para limpiar los floats de las secciones anteriores y que la sección 3 no se monte encima */
+.section1:nth-of-type(3) {
+    clear: both;
+    width: 98%;
+    min-height: auto;
+    margin-top: 10px;
+}
+
+.modoNoche {
+    background-color: #585655;
+    color: #EDEBEB;
+}
+
+.modoNoche a {
+    background-color: #8F84B0;
+    color: #EAE9F0;
+}
+
+.modoNoche button {
+    background-color: rgb(152, 151, 151);
+    color: #EAE9F0;
+}
+
+/* .modoClaro {} */
+
+form {
+    border: 1px solid black;
+    border-radius: 15px;
+    margin: 0.5%;
+}
