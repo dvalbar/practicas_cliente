@@ -14,12 +14,12 @@
 
 <body>
 
-    <h2 id="info"></h2>
+    <!-- <h2 id="info"></h2> -->
 
     <form id="form1" action="">
         <label for="">Usuario: </label>
         <br>
-        <input type="text">
+        <input type="text" id="login">
         <br>
         <label for="">Password: </label>
         <br>
@@ -41,6 +41,19 @@
         <input type="radio" name="edades" id="" value="2"><label>Tengo menos de 18 años</label>
     </form>
 
+    <select name="colores" id="colores" multiple size="6">
+        <option value="" disabled selected>Elige un color</option>
+        <option value="red">Rojo</option>
+        <option value="green">Verde</option>
+        <option value="blue">Azul</option>
+        <option value="yellow">Amarillo</option>
+        <option value="white">Blanco</option>
+    </select>
+
+    <br>
+
+    <textarea name="texto" id="texto" cols="50" rows="15"></textarea>
+
     <!-- <section class="section1">
         <ul id="paises" name="listaPaises">
             <li id="li1" class="impares">España</li>
@@ -52,6 +65,21 @@
         </ul>
         <hr>
     </section> -->
+
+    <br>
+
+    <input type="range" id="volumen" min="0" max="100" step="5">
+    <output id="nivel"></output>
+
+    <br>
+
+    <progress min="0" max="500" value="250"></progress>
+
+    <br>
+    <meter min="0" max="500" value="450" low="100" high="400"></meter>
+    <br>
+    <h2 id="info"></h2>
+    <input type="range" min="0" max="100" step="5" id="range1">
 </body>
 
 </html>
