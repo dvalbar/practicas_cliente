@@ -37,3 +37,12 @@ export default function muestraPassword() {
   // La export default no se importa con llaves {}
   return password;
 }
+
+// Clase Persona
+export class Persona {
+    constructor(nombre = "Anónimo", apellido = "Apellido", password = "1234") {
+        this.nombre = nombre;
+        this.apellido = apellido;
+        this.password = password;
+    }
+}
