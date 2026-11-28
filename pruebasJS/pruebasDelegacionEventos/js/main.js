@@ -1,4 +1,4 @@
-const info = document.getElementById("info");
+const info = document.getElementById("info"); // Parrafo con info
 
 const listaColores = document.getElementById("colores");
 
